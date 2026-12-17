@@ -1,7 +1,1 @@
-{
-  "latestVersionCode": 36,
-  "latestVersionName": "1.0.27",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/ajwasafe-36/AjwaSafe.apk",
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/ajwasafe-36/AjwaSafe-32bit.apk",
-  "releaseNotes": "Auto-update: new versions now appear inside the app. Tap Update Now and the correct file for your phone installs itself."
-}
+{"apkUrl32":"https://github.com/safetywithhafeez/app-updates/releases/download/ajwasafe-37/AjwaSafe-32bit.apk","apkUrl64":"https://github.com/safetywithhafeez/app-updates/releases/download/ajwasafe-37/AjwaSafe.apk","latestVersionCode":37,"latestVersionName":"1.0.28","releaseNotes":"New dashboard: big SCAN QR button, Observations / Violations / Reports folders, no duplicate tiles. New grouped Settings page. Tap Update Now — the correct file for your phone installs itself."}
