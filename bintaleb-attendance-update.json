@@ -1,7 +1,1 @@
-{
-  "latestVersionCode": 23,
-  "latestVersionName": "1.0.0",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-23/BinTalebAttendance.apk",
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-23/BinTalebAttendance-32bit.apk",
-  "releaseNotes": "Overtime YES/NO asked at check-out when duty is over 9 hours. Daily report: 0 = Present (green), 1 = Absent (red), YES/NO = Overtime only."
-}
+{"apkUrl32":"https://github.com/safetywithhafeez/app-updates/releases/download/attendance-24/BinTalebAttendance-32bit.apk","apkUrl64":"https://github.com/safetywithhafeez/app-updates/releases/download/attendance-24/BinTalebAttendance.apk","latestVersionCode":24,"latestVersionName":"1.0.0","releaseNotes":"Sync fix: clearer cloud sync messages, deletion requests now reach the admin. Tap Update Now — the correct file for your phone installs itself."}
