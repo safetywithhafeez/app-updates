@@ -1,1 +1,8 @@
-{"apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-39/BinTalebAttendance-32bit.apk", "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-39/BinTalebAttendance.apk", "latestVersionCode": 39, "latestVersionName": "1.0.0", "releaseNotes": "Sync is automatic now: no fingerprint, no password, no logout. Push Sync and data synchronises. Officers get auto sync and update prompt on mobile. Tap Update Now, do not uninstall."}
+{
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-40/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-40/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-40/BinTalebAttendance.apk",
+  "latestVersionCode": 40,
+  "latestVersionName": "1.0.0",
+  "releaseNotes": "Reports: only 4 menus, worker names list removed. Scan result: incomplete duty (e.g. 5h42) red/orange INCOMPLETE, complete day green. Tap Update Now, do not uninstall."
+}
