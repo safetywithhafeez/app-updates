@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-43/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-43/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-43/BinTalebAttendance.apk",
-  "latestVersionCode": 43,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-44/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-44/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-44/BinTalebAttendance.apk",
+  "latestVersionCode": 44,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Unregistered Workers corrected: explicit flag set by Hafeez (not Face Pending). The 13 sheet workers are added as Unregistered. Workers > Unregistered Workers: Add, Delete, Shift to Registered. Included in Total Workers, Worker Profile, Worker Attendance Record and Gate Pass, excluded from Daily Attendance Report, separate Unregistered Workers Excel. Tap Update Now, do not uninstall, no logout."
+  "releaseNotes": "Unregistered Workers PDF added beside Excel in Reports (same explicit Unregistered flag list). Reports > Unregistered Workers: Unregistered Excel + Unregistered PDF. Included in Total Workers, Worker Profile, Worker Attendance Record and Gate Pass, excluded from Daily Attendance Report. Tap Update Now, do not uninstall, no logout."
 }
