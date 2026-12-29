@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-41/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-41/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-41/BinTalebAttendance.apk",
-  "latestVersionCode": 41,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-42/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-42/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-42/BinTalebAttendance.apk",
+  "latestVersionCode": 42,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Present Today tap now opens team-wise detail: Tile Team, Plumbing Team, Mason, Electrical, Carpenter, Painter, Helper/Labour, Staff - present/absent/total per team, tap a team for its present workers. Tap Update Now, do not uninstall."
+  "releaseNotes": "Unregistered Workers (face not registered): included in Total Workers, Worker Profile, Worker Attendance Record and Gate Pass, excluded from Daily Attendance Report, with separate Unregistered Workers Excel report in Reports. Tap Update Now, do not uninstall."
 }
