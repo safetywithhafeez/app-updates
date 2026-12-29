@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-44/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-44/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-44/BinTalebAttendance.apk",
-  "latestVersionCode": 44,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-45/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-45/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-45/BinTalebAttendance.apk",
+  "latestVersionCode": 45,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Unregistered Workers PDF added beside Excel in Reports (same explicit Unregistered flag list). Reports > Unregistered Workers: Unregistered Excel + Unregistered PDF. Included in Total Workers, Worker Profile, Worker Attendance Record and Gate Pass, excluded from Daily Attendance Report. Tap Update Now, do not uninstall, no logout."
+  "releaseNotes": "Desktop sync fixed: login session now auto-refreshes (no more Sync failed after 1 hour), last data stays on screen, error reason shown. Desktop Daily/Profile PDF signatures now ink-only with no paper background. Tap Update Now, do not uninstall, no logout. Desktop: replace the HTML file on laptop with the new one and sign in once."
 }
