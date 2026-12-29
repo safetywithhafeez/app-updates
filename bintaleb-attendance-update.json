@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-40/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-40/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-40/BinTalebAttendance.apk",
-  "latestVersionCode": 40,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-41/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-41/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-41/BinTalebAttendance.apk",
+  "latestVersionCode": 41,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Reports: only 4 menus, worker names list removed. Scan result: incomplete duty (e.g. 5h42) red/orange INCOMPLETE, complete day green. Tap Update Now, do not uninstall."
+  "releaseNotes": "Present Today tap now opens team-wise detail: Tile Team, Plumbing Team, Mason, Electrical, Carpenter, Painter, Helper/Labour, Staff - present/absent/total per team, tap a team for its present workers. Tap Update Now, do not uninstall."
 }
