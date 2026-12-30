@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-47/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-47/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-47/BinTalebAttendance.apk",
-  "latestVersionCode": 47,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-48/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-48/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-48/BinTalebAttendance.apk",
+  "latestVersionCode": 48,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Dashboard numbers fixed: Total = Present + Absent + Staff + Drivers. Staff/Drivers stay in their own boxes even if manually marked, never double-counted in Present. Tap Update Now, do not uninstall, no logout."
+  "releaseNotes": "Rosewood Amaala project fixed: it is now a project option in Edit Worker (plus Add New Project). Workers moved to Rosewood Amaala show under Rosewood Amaala, not HE1. Tap Update Now, do not uninstall, no logout."
 }
