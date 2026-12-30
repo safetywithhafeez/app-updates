@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-51/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-51/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-51/BinTalebAttendance.apk",
-  "latestVersionCode": 51,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-52/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-52/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-52/BinTalebAttendance.apk",
+  "latestVersionCode": 52,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Update prompt fix: fresh manifest check (no old cached version), automatic retry if first check fails, and Check for Update button in Account/Admin for officers. Tap Update Now, do not uninstall, no logout."
+  "releaseNotes": "Shamim project bar fix: All Projects access now recognised from any account record for his phone number, project chips show for him, and Account shows All Projects ON/OFF. Tap Update Now, do not uninstall, no logout."
 }
