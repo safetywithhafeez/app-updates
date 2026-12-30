@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-49/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-49/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-49/BinTalebAttendance.apk",
-  "latestVersionCode": 49,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-50/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-50/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-50/BinTalebAttendance.apk",
+  "latestVersionCode": 50,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Rosewood Amaala fixed: 'Rose wood amala' and 'Rosewood Amaala' are now ONE project, workers show with correct total. Admin can Add/Delete projects in Admin > Projects (delete blocked while workers are in it). Tap Update Now, do not uninstall, no logout."
+  "releaseNotes": "Project filter multi-select: tap project to select, tap again to unselect, select multiple projects together; Dashboard/Workers/Reports and Daily PDF/Excel follow selection. All Projects clears. Shamim (All Projects access) sees same project bar. Tap Update Now, do not uninstall, no logout."
 }
