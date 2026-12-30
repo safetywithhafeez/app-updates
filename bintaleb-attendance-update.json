@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-46/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-46/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-46/BinTalebAttendance.apk",
-  "latestVersionCode": 46,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-47/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-47/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-47/BinTalebAttendance.apk",
+  "latestVersionCode": 47,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Staff and Drivers attendance optional: included in Total, separate Staff/Drivers dashboard boxes, never counted Absent. Manual overtime hours (0/1/2/3/Other) for Staff/Drivers in Worker Profile, shown in Daily PDF/Excel and Worker Attendance Record. Daily PDF: Evaluation/Profession column added, absent worker whole row red with white writing, Staff/Driver rows blank/normal. Tap Update Now, do not uninstall, no logout."
+  "releaseNotes": "Dashboard numbers fixed: Total = Present + Absent + Staff + Drivers. Staff/Drivers stay in their own boxes even if manually marked, never double-counted in Present. Tap Update Now, do not uninstall, no logout."
 }
