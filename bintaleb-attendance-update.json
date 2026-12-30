@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-45/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-45/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-45/BinTalebAttendance.apk",
-  "latestVersionCode": 45,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-46/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-46/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-46/BinTalebAttendance.apk",
+  "latestVersionCode": 46,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Desktop sync fixed: login session now auto-refreshes (no more Sync failed after 1 hour), last data stays on screen, error reason shown. Desktop Daily/Profile PDF signatures now ink-only with no paper background. Tap Update Now, do not uninstall, no logout. Desktop: replace the HTML file on laptop with the new one and sign in once."
+  "releaseNotes": "Staff and Drivers attendance optional: included in Total, separate Staff/Drivers dashboard boxes, never counted Absent. Manual overtime hours (0/1/2/3/Other) for Staff/Drivers in Worker Profile, shown in Daily PDF/Excel and Worker Attendance Record. Daily PDF: Evaluation/Profession column added, absent worker whole row red with white writing, Staff/Driver rows blank/normal. Tap Update Now, do not uninstall, no logout."
 }
