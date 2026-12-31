@@ -1,8 +1,8 @@
 {
-  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-53/BinTalebAttendance-32bit.apk",
-  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-53/BinTalebAttendance.apk",
-  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-53/BinTalebAttendance.apk",
-  "latestVersionCode": 53,
+  "apkUrl32": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-54/BinTalebAttendance-32bit.apk",
+  "apkUrl64": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-54/BinTalebAttendance.apk",
+  "apkUrl": "https://github.com/safetywithhafeez/app-updates/releases/download/attendance-54/BinTalebAttendance.apk",
+  "latestVersionCode": 54,
   "latestVersionName": "1.0.0",
-  "releaseNotes": "Duty starts 8:00 AM: check-in after 8:00 is Late (7:59/8:00 not Late). Duty Start setting change now saves, syncs and stays after reopening. Tap Update Now, do not uninstall, no logout."
+  "releaseNotes": "Evening check-out will not overwrite morning check-in; duty hours and Late stay correct. Manual Attendance (Back-Time): Admin and Safety Officer can set past check-in/check-out time from Worker profile. Tap Update Now, do not uninstall, no logout."
 }
